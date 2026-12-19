@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>JBL Bar</string>
+    <key>CFBundleDisplayName</key>
+    <string>JBL Bar</string>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <!-- Required: the bar is reached on the local network. -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>JBL Bar controls your soundbar on your Wi-Fi network.</string>
+    <!-- Self-signed server cert on an IP: allow the connection (we validate the
+         client cert ourselves in the URLSession delegate). -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
